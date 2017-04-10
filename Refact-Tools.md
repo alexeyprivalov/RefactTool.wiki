@@ -43,4 +43,4 @@ EOF
 4. And generate new code..
 ./ctags.walker.pl ../libhttpd/ctags.txt ../libhttpd/file_map.txt ../libhttpd/namespace_map.txt
 
-5.
+5. Result should be like this:
