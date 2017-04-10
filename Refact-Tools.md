@@ -51,3 +51,4 @@ namespace_map.txt:
 ./ctags.walker.pl ../libhttpd/ctags.txt ../libhttpd/file_map.txt ../libhttpd/namespace_map.txt
 ```
 5. Result should be like this:
+![](https://1drv.ms/i/s!AoOONsezBS0UgtMVfuPBzHBvfi801w)
